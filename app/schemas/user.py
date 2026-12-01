@@ -12,9 +12,9 @@ class UserResponse(BaseModel):
     role: str
     is_active: bool
 
-     model_config = {
+    model_config = {
         "from_attributes": True
-    }
+      }
 
 class UserLogin(BaseModel):
     username: str

@@ -8,10 +8,6 @@ class ProductCreate(BaseModel):
     is_available: bool = True
     category_id: int
 
-    model_config = {
-        "from_attributes": True
-    }
-
 class ProductResponse(BaseModel):
     id: int
     name: str
@@ -20,6 +16,10 @@ class ProductResponse(BaseModel):
     is_available: bool
     category_id: int
 
-    model_config = {
-        "from_attributes": True
-    }
+model_config = {
+    "from_attributes": True
+}
+
+
+
+   
