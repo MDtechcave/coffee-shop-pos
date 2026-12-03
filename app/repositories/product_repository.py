@@ -22,5 +22,5 @@ def get_product_by_category(db: Session, category_id: str):
     return db.query(Product).filter(Product.category.id == category_id).first()
 
 #Retrieve all products
-def get_all_products(db:Session)
+def get_all_products(db:Session):
     return db.query(Product).all()
