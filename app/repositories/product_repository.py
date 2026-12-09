@@ -18,8 +18,8 @@ def get_product_by_id(db: Session, product_id: int):
     return db.query(Product).filter(Product.id == product_id).first()
 
 #Retrieve products belonging to a category
-def get_product_by_category(db: Session, category_id: str):
-    return db.query(Product).filter(Product.category.id == category_id).first()
+def get_product_by_category(db: Session, category_id: int):
+    return db.query(Product).filter(Product.category_id == category_id).all()
 
 #Retrieve all products
 def get_all_products(db:Session):
