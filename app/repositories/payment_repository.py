@@ -17,7 +17,7 @@ def get_payment_by_id(db: Session, payment_id: int):
 
 #Retrieve Payments belonging to an order
 def get_payment_by_order(db: Session, order_id: int):
-    return db.query(Payment).filter(Payment.order_id == order_id).first()
+    return db.query(Payment).filter(Payment.order_id == order_id).all()
 
 #Retrieve all payments
 def get_all_payments(db: Session):
